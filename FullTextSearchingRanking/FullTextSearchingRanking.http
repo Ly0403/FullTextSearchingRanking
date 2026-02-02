@@ -1,0 +1,6 @@
+@FullTextSearchingRanking_HostAddress = http://localhost:5293
+
+GET {{FullTextSearchingRanking_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
